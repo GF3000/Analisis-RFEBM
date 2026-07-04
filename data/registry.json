@@ -1,0 +1,387 @@
+{
+  "1031584": {
+    "label": "2ª NACIONAL MASCULINA - PRIMERA FASE - GRUPO ÚNICO",
+    "params": {
+      "seleccion": "0",
+      "id": "1031584",
+      "id_ambito": "0",
+      "id_territorial": "21",
+      "id_superficie": "1",
+      "iframe": "0",
+      "id_categoria": "2608",
+      "id_competicion": "209539"
+    },
+    "meta": {
+      "categoria": "CAMPEONATO AUTONÓMICO DE LIGA MASCULINO",
+      "competicion": "2ª NACIONAL MASCULINA",
+      "grupo": "PRIMERA FASE - GRUPO ÚNICO",
+      "temporada": "Temporada 2025/2026"
+    },
+    "csv": "1031584.csv",
+    "n_filas": 9323,
+    "n_partidos": 133,
+    "escudos": {
+      "219371": {
+        "nombre": "BM SANSE 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/305/square_74396b6a72766a626963.jpg",
+        "file": "escudos\\1031584\\219371.jpg",
+        "thumb": "escudos\\1031584\\thumb\\219371.png"
+      },
+      "222467": {
+        "nombre": "CLUB BALONMANO APOSTOL SANTIAGO ARANJUEZ VITALDENT",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/101131/square_346b7877643031353234.jpg",
+        "file": "escudos\\1031584\\222467.jpg",
+        "thumb": "escudos\\1031584\\thumb\\222467.png"
+      },
+      "222572": {
+        "nombre": "AD MENESIANO 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100766/square_63716b3478726b6f6c77.jpg",
+        "file": "escudos\\1031584\\222572.jpg",
+        "thumb": "escudos\\1031584\\thumb\\222572.png"
+      },
+      "219343": {
+        "nombre": "CORAZONISTAS 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100495/square_6d6f7639776e62643930.jpg",
+        "file": "escudos\\1031584\\219343.jpg",
+        "thumb": "escudos\\1031584\\thumb\\219343.png"
+      },
+      "222617": {
+        "nombre": "BACOVI 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/101112/square_7173373963703762696d.jpg",
+        "file": "escudos\\1031584\\222617.jpg",
+        "thumb": "escudos\\1031584\\thumb\\222617.png"
+      },
+      "219275": {
+        "nombre": "TAJAMAR 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100882/square_706c7931346b36796e6f.jpg",
+        "file": "escudos\\1031584\\219275.jpg",
+        "thumb": "escudos\\1031584\\thumb\\219275.png"
+      },
+      "219365": {
+        "nombre": "CLUB BALONMANO GETASUR 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/289/square_3539756966656e646b36.jpg",
+        "file": "escudos\\1031584\\219365.jpg",
+        "thumb": "escudos\\1031584\\thumb\\219365.png"
+      },
+      "219483": {
+        "nombre": "CB PARLA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/2892/square_6b796e6d6675336b7563.jpg",
+        "file": "escudos\\1031584\\219483.jpg",
+        "thumb": "escudos\\1031584\\thumb\\219483.png"
+      },
+      "220134": {
+        "nombre": "AD BALONMANO VILLAVICIOSA DE ODON 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100563/square_713578776474736c3065.jpg",
+        "file": "escudos\\1031584\\220134.jpg",
+        "thumb": "escudos\\1031584\\thumb\\220134.png"
+      },
+      "222513": {
+        "nombre": "CD IPLACEA 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/293/square_6a386d6a6a6d79637067.jpg",
+        "file": "escudos\\1031584\\222513.jpg",
+        "thumb": "escudos\\1031584\\thumb\\222513.png"
+      },
+      "217547": {
+        "nombre": "BM CHAMINADE 2NM",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100518/square_30757264346636796530.jpg",
+        "file": "escudos\\1031584\\217547.jpg",
+        "thumb": "escudos\\1031584\\thumb\\217547.png"
+      },
+      "222504": {
+        "nombre": "CLUB BALONMANO ALCOBENDAS",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/288/square_31323034717539646f75.jpg",
+        "file": "escudos\\1031584\\222504.jpg",
+        "thumb": "escudos\\1031584\\thumb\\222504.png"
+      }
+    },
+    "federacion": "Madrileña"
+  },
+  "1031250": {
+    "label": "DIVISION DE HONOR PLATA FEMENINA - LIGA REGULAR - GRUPO D",
+    "params": {
+      "seleccion": "0",
+      "id": "1031250",
+      "id_ambito": "1",
+      "id_territorial": "9999",
+      "id_superficie": "1",
+      "iframe": "0",
+      "id_categoria": "2525",
+      "id_competicion": "209264"
+    },
+    "meta": {
+      "categoria": "CAMPEONATO ESTATAL DE DIVISION DE HONOR PLATA FEMENINA",
+      "competicion": "DIVISION DE HONOR PLATA FEMENINA",
+      "grupo": "LIGA REGULAR - GRUPO D",
+      "temporada": "Temporada 2025/2026"
+    },
+    "csv": "1031250.csv",
+    "n_filas": 12576,
+    "n_partidos": 182,
+    "federacion": "Real Federación Española"
+  },
+  "1031561": {
+    "label": "SEGUNDA DIVISION NACIONAL MASCULINA - PRIMERA FASE - GRUPO A",
+    "params": {
+      "seleccion": "0",
+      "id": "1031561",
+      "id_ambito": "0",
+      "id_territorial": "26",
+      "id_superficie": "1",
+      "iframe": "0",
+      "id_categoria": "2515",
+      "id_competicion": "209254"
+    },
+    "meta": {
+      "categoria": "COMPETICION TERRITORIAL",
+      "competicion": "SEGUNDA DIVISION NACIONAL MASCULINA",
+      "grupo": "PRIMERA FASE - GRUPO A",
+      "temporada": "Temporada 2025/2026"
+    },
+    "csv": "1031561.csv",
+    "n_filas": 3836,
+    "n_partidos": 56,
+    "federacion": "Andaluza"
+  },
+  "1031241": {
+    "label": "PRIMERA DIVISION MASCULINA - LIGA REGULAR - GRUPO A",
+    "params": {
+      "seleccion": "0",
+      "id": "1031241",
+      "id_ambito": "0",
+      "id_territorial": "9999",
+      "id_superficie": "1",
+      "iframe": "0",
+      "id_categoria": "2526",
+      "id_competicion": "209266"
+    },
+    "meta": {
+      "categoria": "CAMPEONATO ESTATAL DE PRIMERA DIVISION MASCULINA",
+      "competicion": "PRIMERA DIVISION MASCULINA",
+      "grupo": "LIGA REGULAR - GRUPO A",
+      "temporada": ""
+    },
+    "federacion": "Real Federación Española",
+    "csv": "1031241.csv",
+    "n_filas": 17979,
+    "n_partidos": 240,
+    "escudos": {
+      "201286": {
+        "nombre": "SAEPLAST BM. CAÑIZA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/802/square_68676a6e706735713766.jpg",
+        "file": "escudos\\1031241\\201286.jpg",
+        "thumb": "escudos\\1031241\\thumb\\201286.png"
+      },
+      "209461": {
+        "nombre": "DISICLIN BALONMAN LALIN",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/269/square_6e323338383761617937.jpg",
+        "file": "escudos\\1031241\\209461.jpg",
+        "thumb": "escudos\\1031241\\thumb\\209461.png"
+      },
+      "206987": {
+        "nombre": "BALONMANO RECONQUISTA DE VIGO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100642/square_68706177726862643270.jpg",
+        "file": "escudos\\1031241\\206987.jpg",
+        "thumb": "escudos\\1031241\\thumb\\206987.png"
+      },
+      "222050": {
+        "nombre": "Balonmano Ingenio",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/438/square_62346272356939747169.jpg",
+        "file": "escudos\\1031241\\222050.jpg",
+        "thumb": "escudos\\1031241\\thumb\\222050.png"
+      },
+      "201101": {
+        "nombre": "AUTOMANIA LUCEROS",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/789/square_336c70703333346d6f79.jpg",
+        "file": "escudos\\1031241\\201101.jpg",
+        "thumb": "escudos\\1031241\\thumb\\201101.png"
+      },
+      "203986": {
+        "nombre": "GRANITOS IBERICOS CARBALLAL",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/281/square_37363731366836337570.jpg",
+        "file": "escudos\\1031241\\203986.jpg",
+        "thumb": "escudos\\1031241\\thumb\\203986.png"
+      },
+      "212106": {
+        "nombre": "LIRON TEUCRO 80 ANIVERSARIO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/266/square_386f736d727766393138.jpg",
+        "file": "escudos\\1031241\\212106.jpg",
+        "thumb": "escudos\\1031241\\thumb\\212106.png"
+      },
+      "215049": {
+        "nombre": "BM. PORRI?O",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/267/square_667767736375666d6e79.jpg",
+        "file": "escudos\\1031241\\215049.jpg",
+        "thumb": "escudos\\1031241\\thumb\\215049.png"
+      },
+      "201330": {
+        "nombre": "CALVO XIRIA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/260/square_76786a66626c326a6838.jpg",
+        "file": "escudos\\1031241\\201330.jpg",
+        "thumb": "escudos\\1031241\\thumb\\201330.png"
+      },
+      "222118": {
+        "nombre": "BM LANZAROTE CIUDAD DE ARRECIFE",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/103/square_71647165706f626e6571.jpg",
+        "file": "escudos\\1031241\\222118.jpg",
+        "thumb": "escudos\\1031241\\thumb\\222118.png"
+      },
+      "221996": {
+        "nombre": "BM CULLEREDO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100582/square_703971326b343271766c.jpg",
+        "file": "escudos\\1031241\\221996.jpg",
+        "thumb": "escudos\\1031241\\thumb\\221996.png"
+      },
+      "209271": {
+        "nombre": "BM RIBEIRO RODOSA OURENSE PROVINCIA TERMAL",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/861/square_756275366e7579666363.jpg",
+        "file": "escudos\\1031241\\209271.jpg",
+        "thumb": "escudos\\1031241\\thumb\\209271.png"
+      },
+      "222073": {
+        "nombre": "VALINOX NOVÁS",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/275/square_7775396178773870696b.jpg",
+        "file": "escudos\\1031241\\222073.jpg",
+        "thumb": "escudos\\1031241\\thumb\\222073.png"
+      },
+      "219023": {
+        "nombre": "\"SERMARTHER\" CIUDAD DE TACORONTE",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100770/square_636b3168667565696b6e.jpg",
+        "file": "escudos\\1031241\\219023.jpg",
+        "thumb": "escudos\\1031241\\thumb\\219023.png"
+      },
+      "201174": {
+        "nombre": "BUEU ATLETICO BALONMAN",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/278/square_6961657834656675626f.jpg",
+        "file": "escudos\\1031241\\201174.jpg",
+        "thumb": "escudos\\1031241\\thumb\\201174.png"
+      },
+      "212058": {
+        "nombre": "GALDAR GRAN CANARIA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100063/square_753164376f726e383539.jpg",
+        "file": "escudos\\1031241\\212058.jpg",
+        "thumb": "escudos\\1031241\\thumb\\212058.png"
+      }
+    }
+  },
+  "1031242": {
+    "label": "PRIMERA DIVISION MASCULINA - LIGA REGULAR - GRUPO B",
+    "params": {
+      "seleccion": "0",
+      "id": "1031242",
+      "id_ambito": "0",
+      "id_territorial": "9999",
+      "id_superficie": "1",
+      "iframe": "0",
+      "id_categoria": "2526",
+      "id_competicion": "209266"
+    },
+    "meta": {
+      "categoria": "CAMPEONATO ESTATAL DE PRIMERA DIVISION MASCULINA",
+      "competicion": "PRIMERA DIVISION MASCULINA",
+      "grupo": "LIGA REGULAR - GRUPO B",
+      "temporada": ""
+    },
+    "federacion": "Real Federación Española",
+    "csv": "1031242.csv",
+    "n_filas": 18161,
+    "n_partidos": 240,
+    "escudos": {
+      "215209": {
+        "nombre": "SDC ASTANDER ASTILLERO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/112/square_626a3568337770617030.jpg",
+        "file": "escudos\\1031242\\215209.jpg",
+        "thumb": "escudos\\1031242\\thumb\\215209.png"
+      },
+      "201259": {
+        "nombre": "SAFA - MADRID",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/285/square_3068676f666f61337039.jpg",
+        "file": "escudos\\1031242\\201259.jpg",
+        "thumb": "escudos\\1031242\\thumb\\201259.png"
+      },
+      "218846": {
+        "nombre": "CLINISORD MARAVILLAS",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100757/square_3131346b3933316d3868.jpg",
+        "file": "escudos\\1031242\\218846.jpg",
+        "thumb": "escudos\\1031242\\thumb\\218846.png"
+      },
+      "218714": {
+        "nombre": "BM CAJA RURAL DE ZAMORA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/437/square_63636e32723372766336.jpg",
+        "file": "escudos\\1031242\\218714.jpg",
+        "thumb": "escudos\\1031242\\thumb\\218714.png"
+      },
+      "214942": {
+        "nombre": "GRUPO EGIDO BM PINTO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/295/square_34627175737039666437.jpg",
+        "file": "escudos\\1031242\\214942.jpg",
+        "thumb": "escudos\\1031242\\thumb\\214942.png"
+      },
+      "201273": {
+        "nombre": "UNIVERSIDAD DE LEON ADEMAR",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/126/square_70636d736b6d31387577.jpg",
+        "file": "escudos\\1031242\\201273.jpg",
+        "thumb": "escudos\\1031242\\thumb\\201273.png"
+      },
+      "206950": {
+        "nombre": "SEGURA E HIJOS BM SANSE",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/305/square_74396b6a72766a626963.jpg",
+        "file": "escudos\\1031242\\206950.jpg",
+        "thumb": "escudos\\1031242\\thumb\\206950.png"
+      },
+      "209685": {
+        "nombre": "CAJA VIVA - BALONMANO CAMARGO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/115/square_633062667072386c3368.jpg",
+        "file": "escudos\\1031242\\209685.jpg",
+        "thumb": "escudos\\1031242\\thumb\\209685.png"
+      },
+      "212129": {
+        "nombre": "BATHCO BM. TORRELAVEGA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/117/square_73726e3132697065736b.jpg",
+        "file": "escudos\\1031242\\212129.jpg",
+        "thumb": "escudos\\1031242\\thumb\\212129.png"
+      },
+      "209180": {
+        "nombre": "CONGESA XXI CIUDAD DE SALAMANCA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/135/square_366a6b36366f3834316a.jpg",
+        "file": "escudos\\1031242\\209180.jpg",
+        "thumb": "escudos\\1031242\\thumb\\209180.png"
+      },
+      "218779": {
+        "nombre": "HORIZONTE ATLETICA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/69/square_6d6b7235397562793961.jpg",
+        "file": "escudos\\1031242\\218779.jpg",
+        "thumb": "escudos\\1031242\\thumb\\218779.png"
+      },
+      "222005": {
+        "nombre": "LAFUENTE PEREDA CIUDAD DE SANTANDER",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/100625/square_34397965676d386c7565.jpg",
+        "file": "escudos\\1031242\\222005.jpg",
+        "thumb": "escudos\\1031242\\thumb\\222005.png"
+      },
+      "209500": {
+        "nombre": "AUTO-CENTER PRINCIPADO",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/2898/square_35723432687275366a39.jpg",
+        "file": "escudos\\1031242\\209500.jpg",
+        "thumb": "escudos\\1031242\\thumb\\209500.png"
+      },
+      "215350": {
+        "nombre": "RECOLETAS ARROYO CABERO EDIFICACIONES",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/807/square_6d686d673264306d316f.jpg",
+        "file": "escudos\\1031242\\215350.jpg",
+        "thumb": "escudos\\1031242\\thumb\\215350.png"
+      },
+      "214998": {
+        "nombre": "REAL GRUPO DE CULTURA COVADONGA",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/70/square_646e366b316534346e76.jpg",
+        "file": "escudos\\1031242\\214998.jpg",
+        "thumb": "escudos\\1031242\\thumb\\214998.png"
+      },
+      "209246": {
+        "nombre": "ROYAL PREMIUM GIJON",
+        "url": "http://balonmano.isquad.es/images/afiliacion_clubs/488/square_32383967706436617972.jpg",
+        "file": "escudos\\1031242\\209246.jpg",
+        "thumb": "escudos\\1031242\\thumb\\209246.png"
+      }
+    }
+  }
+}
